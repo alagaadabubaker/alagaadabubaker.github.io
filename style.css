@@ -40,10 +40,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;ba
 @media(max-width:620px){.reels .three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);gap:16px;padding-bottom:12px}.reels article{flex:0 0 76%;scroll-snap-align:start}.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.figs{gap:12px;font-size:14px;line-height:1.5}.how ol,.exp li{grid-template-columns:minmax(0,1fr)}.exp li{gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 .gap{margin-bottom:30px}.exp+.contact .big,.contact>.big{margin-top:24px}
-/* Septuple A studio site */
-.brand{--yellow:var(--blue)}.brand header{background:var(--cream);color:var(--ink)}.brand .me{display:flex;align-items:center;gap:10px;font-size:19px}.brand #lang{color:#fff}
-.brand .hero{color:#fff}.brand .hero .btn{background:#fff;color:var(--ink);border-color:#fff}.brand .hero .line{background:none;color:#fff}.brand h1{font-size:clamp(40px,5vw,74px);line-height:1.25;letter-spacing:0;text-wrap:balance}.brand:lang(en) h1{line-height:1.06;letter-spacing:-.02em}
-.serv{background:#fff}.serv .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw;margin-bottom:0}.serv .two>div{border-top:8px solid var(--red);padding-top:22px}.serv .two>div+div{border-color:var(--blue)}.serv h3{font-size:26px}
-.brand .growth{background:var(--red);color:#fff}.brand .how li:nth-child(3){border-color:var(--red)}.brand .how li:nth-child(4){border-color:var(--blue)}.brand .contact{background:var(--red);color:#fff}
-.brand :focus-visible{outline-color:var(--ink)}
-@media(max-width:620px){.serv .two{grid-template-columns:minmax(0,1fr);gap:28px}}
+.tag{font-weight:600;margin-bottom:14px}
+.c2c{background:#0a7a4d;color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.c2c>div:first-child{padding:clamp(56px,7vw,96px) var(--g)}.c2c ol{margin-top:36px}.c2c li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:6px 24px;padding:18px 0;border-top:2px solid var(--yellow)}.c2c li h3{color:var(--yellow)}
+.phones{background:var(--yellow);display:flex;justify-content:center;align-items:center;gap:clamp(14px,2.4vw,36px);padding:clamp(36px,5vw,64px) 24px}.phones img{width:min(44%,300px);border:6px solid var(--ink);border-radius:26px}:lang(ar) .phones .en,:lang(en) .phones .ar{display:none}
+@media(max-width:1000px){.c2c{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.c2c li{grid-template-columns:minmax(0,1fr)}}
